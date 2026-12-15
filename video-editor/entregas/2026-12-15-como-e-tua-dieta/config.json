@@ -1,0 +1,227 @@
+{
+ "src_size": [
+  720,
+  1280
+ ],
+ "tight_y0": 20,
+ "logo_y": 150,
+ "first_zoom": "T",
+ "last_end": 57.6,
+ "speech_end": 57.4,
+ "tail": 2.3,
+ "sfx": [
+  [
+   "whoosh",
+   17.11,
+   -14
+  ],
+  [
+   "whoosh",
+   46.55,
+   -14
+  ]
+ ],
+ "cues": [
+  [
+   0.5,
+   "CARA, MINHA DIETA É MUITO SIMPLES,",
+   [
+    "SIMPLES,"
+   ]
+  ],
+  [
+   1.91,
+   "INCLUSIVE, ELA É BEM DIFERENTE",
+   [
+    "DIFERENTE"
+   ],
+   true
+  ],
+  [
+   3.21,
+   "DO QUE EU FAÇO COM MEUS ALUNOS.",
+   [
+    "ALUNOS."
+   ]
+  ],
+  [
+   4.21,
+   "MEUS ALUNOS TÊM LISTA DE SUBSTITUIÇÃO,",
+   [
+    "SUBSTITUIÇÃO,"
+   ],
+   true
+  ],
+  [
+   6.49,
+   "TEM VÁRIAS OPÇÕES",
+   [
+    "OPÇÕES"
+   ]
+  ],
+  [
+   9.85,
+   "POR REFEIÇÃO,",
+   [
+    "REFEIÇÃO,"
+   ]
+  ],
+  [
+   10.6,
+   "TEM QUASE UM CARDÁPIO COMPLETO",
+   [
+    "CARDÁPIO",
+    "COMPLETO"
+   ],
+   true
+  ],
+  [
+   12.0,
+   "DO QUE ELES PODEM COMER.",
+   [],
+   true
+  ],
+  [
+   13.54,
+   "DÁ PRA VARIAR BASTANTE.",
+   [
+    "VARIAR"
+   ]
+  ],
+  [
+   14.94,
+   "EU GOSTO DE COMER",
+   []
+  ],
+  [
+   15.8,
+   "A MESMA COISA TODO DIA.",
+   [
+    "MESMA",
+    "COISA"
+   ],
+   true
+  ],
+  [
+   17.11,
+   "ENTÃO MINHA DIETA SÃO BASICAMENTE",
+   [
+    "DIETA"
+   ]
+  ],
+  [
+   18.77,
+   "2 REFEIÇÕES DE 200 G DE FRANGO",
+   [
+    "200",
+    "G",
+    "FRANGO"
+   ]
+  ],
+  [
+   21.05,
+   "COM 200 G DE ARROZ COM LEGUMES",
+   [
+    "ARROZ",
+    "LEGUMES"
+   ]
+  ],
+  [
+   23.81,
+   "E DOIS SHAKES",
+   [
+    "SHAKES"
+   ]
+  ],
+  [
+   24.94,
+   "DE MORANGO E AMORA",
+   [
+    "MORANGO",
+    "AMORA"
+   ]
+  ],
+  [
+   26.45,
+   "COM MEL, WHEY E AVEIA.",
+   [
+    "MEL,",
+    "WHEY",
+    "AVEIA."
+   ]
+  ],
+  [
+   30.81,
+   "E NO MEIO DISSO TUDO",
+   []
+  ],
+  [
+   31.49,
+   "TEM UMA CREPIOCA COM DOCE DE LEITE",
+   [
+    "CREPIOCA"
+   ],
+   true
+  ],
+  [
+   33.06,
+   "QUE EU VOU MOSTRAR PRA VOCÊS HOJE.",
+   [
+    "HOJE."
+   ]
+  ],
+  [
+   35.07,
+   "EU NÃO SOU ENJOADO.",
+   [
+    "ENJOADO."
+   ]
+  ],
+  [
+   46.55,
+   "E EU GOSTO DE COMER A MESMA COISA",
+   [
+    "MESMA",
+    "COISA"
+   ]
+  ],
+  [
+   48.59,
+   "TODO DIA POR QUESTÃO DE ORGANIZAÇÃO.",
+   [
+    "ORGANIZAÇÃO."
+   ],
+   true
+  ],
+  [
+   50.48,
+   "EU FAÇO MARMITAS",
+   [
+    "MARMITAS"
+   ]
+  ],
+  [
+   51.6,
+   "NORMALMENTE NO DOMINGO.",
+   [
+    "DOMINGO."
+   ],
+   true
+  ],
+  [
+   53.95,
+   "E AÍ FICA TUDO PRONTO PRA SEMANA.",
+   [
+    "SEMANA."
+   ]
+  ],
+  [
+   55.7,
+   "GASTO SÓ UMA OU DUAS PANELAS NO MÁXIMO.",
+   [
+    "PANELAS"
+   ],
+   true
+  ]
+ ]
+}
