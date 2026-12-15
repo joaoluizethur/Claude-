@@ -96,6 +96,41 @@
    "W"
   ],
   [
+   78.9,
+   82.26666666666667,
+   "T"
+  ],
+  [
+   82.53333333333333,
+   84.13333333333334,
+   "W"
+  ],
+  [
+   85.33333333333333,
+   86.43333333333334,
+   "W"
+  ],
+  [
+   86.6,
+   88.66666666666667,
+   "T"
+  ],
+  [
+   90.0,
+   92.83333333333333,
+   "T"
+  ],
+  [
+   94.03333333333333,
+   95.86666666666666,
+   "W"
+  ],
+  [
+   96.73333333333333,
+   98.43333333333334,
+   "W"
+  ],
+  [
    101.6,
    102.6,
    "T"
@@ -131,7 +166,7 @@
    "T"
   ]
  ],
- "total_v": 58.86666666666667,
+ "total_v": 73.36666666666667,
  "cues": [
   [
    0.01,
@@ -242,35 +277,75 @@
    "VAI CONTINUAR PERDENDO AINDA MAIS"
   ],
   [
-   43.81,
-   "UM FEEDBACK AÍ QUE ELE DEIXOU"
+   43.8,
+   "E TUDO QUE ELE TÁ PERDENDO, NA MAIOR PARTE,"
   ],
   [
-   46.03,
-   "TEM SIDO MUITO BOM"
+   45.59,
+   "COM CERTEZA É GORDURA, TÁ?"
   ],
   [
-   47.19,
-   "É UMA MUDANÇA DE ROTINA, CLARO,"
+   47.18,
+   "DIFERENTE DESSAS DIETAS LOUCAS DE"
   ],
   [
-   48.64,
-   "MAS JÁ ME SINTO MUITO MAIS DISPOSTO"
+   48.77,
+   "SALADA, SÓ PEIXE E SALADA,"
   ],
   [
-   50.33,
-   "E TENDO MUITO MAIS ENERGIA PRA VIDA EM GERAL"
+   50.92,
+   "CORTAR CARBOIDRATO"
   ],
   [
-   52.38,
-   "QUISER MUDAR TEU FÍSICO, QUISER MUDAR TUA VIDA"
+   51.93,
+   "QUE A MAIOR PARTE DO QUE TU PERDE"
+  ],
+  [
+   53.27,
+   "É RETENÇÃO LÍQUIDA, E NÃO GORDURA"
   ],
   [
    54.77,
+   "O QUE ESSE CARA TÁ PERDENDO"
+  ],
+  [
+   55.85,
+   "VAI CONTINUAR PERDENDO"
+  ],
+  [
+   56.6,
+   "90% GORDURA, COM CERTEZA"
+  ],
+  [
+   58.31,
+   "UM FEEDBACK AÍ QUE ELE DEIXOU"
+  ],
+  [
+   60.53,
+   "TEM SIDO MUITO BOM"
+  ],
+  [
+   61.69,
+   "É UMA MUDANÇA DE ROTINA, CLARO,"
+  ],
+  [
+   63.14,
+   "MAS JÁ ME SINTO MUITO MAIS DISPOSTO"
+  ],
+  [
+   64.83,
+   "E TENDO MUITO MAIS ENERGIA PRA VIDA EM GERAL"
+  ],
+  [
+   66.88,
+   "QUISER MUDAR TEU FÍSICO, QUISER MUDAR TUA VIDA"
+  ],
+  [
+   69.27,
    "VEM PRO TIME!"
   ],
   [
-   55.4,
+   69.9,
    "LINK NA BIO"
   ]
  ]

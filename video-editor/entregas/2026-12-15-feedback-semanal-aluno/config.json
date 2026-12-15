@@ -41,7 +41,7 @@
   [
    "cards/peso.png",
    69.71,
-   76.13
+   82.4
   ],
   [
    "cards/feedback.png",
@@ -223,6 +223,72 @@
    74.15,
    "VAI CONTINUAR PERDENDO AINDA MAIS",
    []
+  ],
+  [
+   78.89,
+   "E TUDO QUE ELE TÁ PERDENDO, NA MAIOR PARTE,",
+   []
+  ],
+  [
+   80.72,
+   "COM CERTEZA É GORDURA, TÁ?",
+   [
+    "GORDURA,"
+   ],
+   true
+  ],
+  [
+   82.55,
+   "DIFERENTE DESSAS DIETAS LOUCAS DE",
+   [
+    "LOUCAS"
+   ]
+  ],
+  [
+   85.33,
+   "SALADA, SÓ PEIXE E SALADA,",
+   []
+  ],
+  [
+   87.55,
+   "CORTAR CARBOIDRATO",
+   [
+    "CARBOIDRATO"
+   ],
+   true
+  ],
+  [
+   89.33,
+   "QUE A MAIOR PARTE DO QUE TU PERDE",
+   []
+  ],
+  [
+   91.3,
+   "É RETENÇÃO LÍQUIDA, E NÃO GORDURA",
+   [
+    "RETENÇÃO",
+    "LÍQUIDA,"
+   ],
+   true
+  ],
+  [
+   94.02,
+   "O QUE ESSE CARA TÁ PERDENDO",
+   []
+  ],
+  [
+   95.0,
+   "VAI CONTINUAR PERDENDO",
+   [],
+   true
+  ],
+  [
+   96.51,
+   "90% GORDURA, COM CERTEZA",
+   [
+    "90%",
+    "GORDURA,"
+   ]
   ],
   [
    101.61,
