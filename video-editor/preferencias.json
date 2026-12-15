@@ -36,7 +36,8 @@
     "trilha_excecoes": "Oktoberfest (2026-10-20): polka bavara original (pipeline/gen_polka.py + FluidSynth) SO nesse video; padrao continua a trilha eletronica",
     "memes": "videos de humor curtos: nao cortar a pausa da piada, punch-in seco na revelacao, congelar em frame nitido com o CTA; nao esticar pra 30s",
     "videos_em_partes": "quando chegam 2+ arquivos do mesmo cenario (ex: 60s + continuacao), juntar na ordem e remover a frase repetida na emenda",
-    "ambiente": "script de setup do ambiente \"Padrao\" instala os pacotes e baixa whisper turbo + silero_vad em /opt/video-editor; fontes/logo/sfx sao recriados do repo (pipeline/gen_sfx.py, assets/logo-et-team.png, @fontsource/montserrat via npm)"
+    "ambiente": "script de setup do ambiente \"Padrao\" instala os pacotes e baixa whisper turbo + silero_vad em /opt/video-editor; fontes/logo/sfx sao recriados do repo (pipeline/gen_sfx.py, assets/logo-et-team.png, @fontsource/montserrat via npm)",
+    "cards_prints": "prints de feedback/check-in de aluno viram cards (cantos arredondados + sombra) que sobem com fade sob o logo (y=225, 92%) enquanto ele le a resposta; legenda repete o conteudo. build2.py: config \"cards\""
   },
   "cta_final": "\"ME SIGA PARA MAIS\" (\"ME SIGA\" em #86C6F0), caixa #242424, slide de baixo + fade 0.5s logo apos a ultima fala; ultimo frame congelado ~2.3s. build.py: CTA / TAIL"
 }

@@ -1,0 +1,277 @@
+{
+ "shots": [
+  [
+   3.2333333333333334,
+   6.966666666666667,
+   "T"
+  ],
+  [
+   7.2,
+   10.1,
+   "W"
+  ],
+  [
+   10.566666666666666,
+   12.266666666666667,
+   "T"
+  ],
+  [
+   12.733333333333333,
+   14.6,
+   "T"
+  ],
+  [
+   15.033333333333333,
+   16.533333333333335,
+   "W"
+  ],
+  [
+   21.466666666666665,
+   26.633333333333333,
+   "W"
+  ],
+  [
+   27.433333333333334,
+   28.766666666666666,
+   "T"
+  ],
+  [
+   28.766666666666666,
+   31.1,
+   "T"
+  ],
+  [
+   33.63333333333333,
+   36.0,
+   "W"
+  ],
+  [
+   36.266666666666666,
+   38.166666666666664,
+   "W"
+  ],
+  [
+   38.7,
+   40.56666666666667,
+   "T"
+  ],
+  [
+   40.666666666666664,
+   43.1,
+   "T"
+  ],
+  [
+   53.13333333333333,
+   56.56666666666667,
+   "W"
+  ],
+  [
+   56.666666666666664,
+   59.46666666666667,
+   "T"
+  ],
+  [
+   59.96666666666667,
+   62.5,
+   "W"
+  ],
+  [
+   69.7,
+   72.33333333333333,
+   "T"
+  ],
+  [
+   72.53333333333333,
+   73.86666666666666,
+   "W"
+  ],
+  [
+   74.13333333333334,
+   75.3,
+   "W"
+  ],
+  [
+   75.33333333333333,
+   76.13333333333334,
+   "W"
+  ],
+  [
+   101.6,
+   102.6,
+   "T"
+  ],
+  [
+   102.8,
+   108.33333333333333,
+   "T"
+  ],
+  [
+   108.73333333333333,
+   110.76666666666667,
+   "W"
+  ],
+  [
+   117.56666666666666,
+   119.96666666666667,
+   "W"
+  ],
+  [
+   120.46666666666667,
+   121.1,
+   "T"
+  ],
+  [
+   121.46666666666667,
+   122.2,
+   "T"
+  ],
+  [
+   122.23333333333333,
+   122.66666666666667,
+   "T"
+  ]
+ ],
+ "total_v": 58.86666666666667,
+ "cues": [
+  [
+   0.01,
+   "EU VOU MOSTRAR HOJE PRA VOCÊS"
+  ],
+  [
+   1.56,
+   "O PRIMEIRO FEEDBACK SEMANAL DE UM ALUNO"
+  ],
+  [
+   3.74,
+   "MEU AQUI NA CONSULTORIA"
+  ],
+  [
+   5.36,
+   "ELE ERA UM CARA SEDENTÁRIO,"
+  ],
+  [
+   6.64,
+   "NÃO TREINAVA, NÃO COMIA DIREITO"
+  ],
+  [
+   8.35,
+   "FAZ UMA SEMANA QUE ELE TÁ AQUI COM A GENTE"
+  ],
+  [
+   10.21,
+   "FAZENDO TREINO E DIETA"
+  ],
+  [
+   11.71,
+   "DE 0 A 100%, QUANTO SEGUIU O PLANO?"
+  ],
+  [
+   13.55,
+   "70%"
+  ],
+  [
+   14.56,
+   "TEVE UM PROBLEMA NO APLICATIVO"
+  ],
+  [
+   15.55,
+   "QUE A GENTE JÁ RESOLVEU"
+  ],
+  [
+   16.87,
+   "ALGO SAIU DO COMBINADO?"
+  ],
+  [
+   18.21,
+   "TERÇA COMEU PIZZA, ROLÊ COM OS AMIGOS"
+  ],
+  [
+   20.54,
+   "ENERGIA NO DIA A DIA, DE 0 A 10?"
+  ],
+  [
+   22.9,
+   "10, TEM MUITO MAIS DISPOSIÇÃO AGORA"
+  ],
+  [
+   24.8,
+   "ELE TÁ TREINANDO MELHOR, TÁ TREINANDO"
+  ],
+  [
+   26.67,
+   "NÃO TREINAVA ANTES, TÁ COMENDO MUITO MELHOR"
+  ],
+  [
+   29.1,
+   "SEU SONO PIOROU, MELHOROU"
+  ],
+  [
+   30.87,
+   "OU FICOU IGUAL À SEMANA PASSADA?"
+  ],
+  [
+   32.06,
+   "MELHOROU!"
+  ],
+  [
+   32.53,
+   "SINTO MUITO MAIS SONO E DURMO MUITO MELHOR"
+  ],
+  [
+   35.35,
+   "OU SEJA, ALÉM DE TUDO ISSO"
+  ],
+  [
+   36.86,
+   "ELE TÁ SE RECUPERANDO MELHOR"
+  ],
+  [
+   37.88,
+   "PESO ATUAL: 90 KG"
+  ],
+  [
+   38.97,
+   "ELE COMEÇOU COM 92"
+  ],
+  [
+   40.5,
+   "ELE JÁ PERDEU 2 KG"
+  ],
+  [
+   41.85,
+   "VAI CONTINUAR PERDENDO AINDA MAIS"
+  ],
+  [
+   43.81,
+   "UM FEEDBACK AÍ QUE ELE DEIXOU"
+  ],
+  [
+   46.03,
+   "TEM SIDO MUITO BOM"
+  ],
+  [
+   47.19,
+   "É UMA MUDANÇA DE ROTINA, CLARO,"
+  ],
+  [
+   48.64,
+   "MAS JÁ ME SINTO MUITO MAIS DISPOSTO"
+  ],
+  [
+   50.33,
+   "E TENDO MUITO MAIS ENERGIA PRA VIDA EM GERAL"
+  ],
+  [
+   52.38,
+   "QUISER MUDAR TEU FÍSICO, QUISER MUDAR TUA VIDA"
+  ],
+  [
+   54.77,
+   "VEM PRO TIME!"
+  ],
+  [
+   55.4,
+   "LINK NA BIO"
+  ]
+ ]
+}
