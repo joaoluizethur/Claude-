@@ -1,0 +1,238 @@
+{
+ "src_size": [
+  720,
+  1280
+ ],
+ "tight_y0": 20,
+ "logo_y": 150,
+ "first_zoom": "T",
+ "last_end": 47.9,
+ "speech_end": 47.6,
+ "tail": 2.3,
+ "sfx": [
+  [
+   "whoosh",
+   13.11,
+   -14
+  ],
+  [
+   "whoosh",
+   31.51,
+   -14
+  ]
+ ],
+ "cues": [
+  [
+   1.2,
+   "TRABALHAR 12 HORAS NO DIA",
+   [
+    "12",
+    "HORAS"
+   ]
+  ],
+  [
+   3.5,
+   "ATRAPALHA MEU GANHO DE MASSA?",
+   [
+    "GANHO",
+    "MASSA?"
+   ],
+   true
+  ],
+  [
+   4.7,
+   "OU TENHO CHANCE DE FICAR IGUAL VOCÊ?",
+   [
+    "IGUAL",
+    "VOCÊ?"
+   ],
+   true
+  ],
+  [
+   7.77,
+   "CARA,",
+   []
+  ],
+  [
+   9.08,
+   "TEM DIA QUE EU ENTRO NA ACADEMIA",
+   [
+    "ACADEMIA"
+   ]
+  ],
+  [
+   10.35,
+   "ÀS 6 DA MANHÃ",
+   [
+    "6",
+    "DA",
+    "MANHÃ"
+   ],
+   true
+  ],
+  [
+   11.5,
+   "E SAIO ÀS 7 DA NOITE.",
+   [
+    "7",
+    "DA",
+    "NOITE."
+   ]
+  ],
+  [
+   13.11,
+   "TU TENDO CONDIÇÃO DE TREINAR",
+   [
+    "TREINAR"
+   ]
+  ],
+  [
+   14.35,
+   "DE 3 A 5 VEZES NA SEMANA,",
+   [
+    "3",
+    "A",
+    "5",
+    "VEZES"
+   ],
+   true
+  ],
+  [
+   16.28,
+   "FAZER UMA DIETA DE 3 A 5",
+   [
+    "DIETA"
+   ]
+  ],
+  [
+   17.85,
+   "REFEIÇÕES POR DIA,",
+   [
+    "REFEIÇÕES"
+   ],
+   true
+  ],
+  [
+   20.41,
+   "TEM CONDIÇÃO DE CHEGAR",
+   []
+  ],
+  [
+   21.51,
+   "A QUALQUER RESULTADO.",
+   [
+    "QUALQUER",
+    "RESULTADO."
+   ],
+   true
+  ],
+  [
+   23.12,
+   "O QUE TU TEM QUE ACHAR",
+   []
+  ],
+  [
+   24.67,
+   "É UM PLANO",
+   [
+    "PLANO"
+   ],
+   true
+  ],
+  [
+   26.07,
+   "QUE COMBINE CONTIGO, UM PLANO",
+   [
+    "COMBINE"
+   ]
+  ],
+  [
+   27.3,
+   "QUE TU TEM ADERÊNCIA",
+   [
+    "ADERÊNCIA"
+   ]
+  ],
+  [
+   29.92,
+   "E TAMBÉM SE DEDICAR.",
+   [
+    "DEDICAR."
+   ]
+  ],
+  [
+   31.51,
+   "NO CASO, EU FAÇO MARMITA",
+   [
+    "MARMITA"
+   ]
+  ],
+  [
+   32.9,
+   "QUANDO ESTOU MUITO NA CORRERIA.",
+   [
+    "CORRERIA."
+   ],
+   true
+  ],
+  [
+   34.73,
+   "COMO MARMITA,",
+   [
+    "MARMITA,"
+   ]
+  ],
+  [
+   35.55,
+   "COMO MAIS REFEIÇÕES LÍQUIDAS",
+   [
+    "LÍQUIDAS"
+   ],
+   true
+  ],
+  [
+   39.11,
+   "PRA SEREM MAIS RÁPIDAS, MAIS PRÁTICAS.",
+   [
+    "RÁPIDAS,",
+    "PRÁTICAS."
+   ]
+  ],
+  [
+   41.43,
+   "ENTÃO, TUDO ADAPTADO,",
+   [
+    "ADAPTADO,"
+   ]
+  ],
+  [
+   42.9,
+   "PLANEJADO PRA TI.",
+   [
+    "PLANEJADO"
+   ],
+   true
+  ],
+  [
+   44.49,
+   "TU TEM CONDIÇÃO",
+   [
+    "CONDIÇÃO"
+   ]
+  ],
+  [
+   45.53,
+   "DE GANHAR,",
+   [
+    "GANHAR,"
+   ]
+  ],
+  [
+   46.54,
+   "DE TER RESULTADOS.",
+   [
+    "RESULTADOS."
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,43 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ET,96,&H00EBEBEB&,&H00EBEBEB&,&H00242424&,&H90000000&,0,0,0,0,100,100,1,0,1,8,4,5,108,108,0,1
+Style: Cta,Montserrat ET,78,&H00EBEBEB&,&H00EBEBEB&,&H00242424&,&H26242424&,0,0,0,0,100,100,1,0,3,26,0,5,108,108,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.86,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TRABALHAR {\c&H00F0C686&}12{\c&H00EBEBEB&}\N{\c&H00F0C686&}HORAS{\c&H00EBEBEB&} NO DIA
+Dialogue: 0,0:00:01.86,0:00:02.88,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}ATRAPALHA MEU\N{\c&H00F0C686&}GANHO{\c&H00EBEBEB&} DE {\c&H00F0C686&}MASSA?{\c&H00EBEBEB&}
+Dialogue: 0,0:00:02.88,0:00:05.24,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}OU TENHO CHANCE DE\NFICAR {\c&H00F0C686&}IGUAL{\c&H00EBEBEB&} {\c&H00F0C686&}VOCÊ?{\c&H00EBEBEB&}
+Dialogue: 0,0:00:05.24,0:00:05.61,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}CARA,
+Dialogue: 0,0:00:05.61,0:00:06.92,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TEM DIA QUE EU\NENTRO NA {\c&H00F0C686&}ACADEMIA{\c&H00EBEBEB&}
+Dialogue: 0,0:00:06.92,0:00:07.60,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}ÀS {\c&H00F0C686&}6{\c&H00EBEBEB&} {\c&H00F0C686&}DA{\c&H00EBEBEB&} {\c&H00F0C686&}MANHÃ{\c&H00EBEBEB&}
+Dialogue: 0,0:00:07.60,0:00:08.98,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}E SAIO ÀS {\c&H00F0C686&}7{\c&H00EBEBEB&} {\c&H00F0C686&}DA{\c&H00EBEBEB&} {\c&H00F0C686&}NOITE.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:08.98,0:00:10.18,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TU TENDO CONDIÇÃO\NDE {\c&H00F0C686&}TREINAR{\c&H00EBEBEB&}
+Dialogue: 0,0:00:10.18,0:00:11.45,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}DE {\c&H00F0C686&}3{\c&H00EBEBEB&} {\c&H00F0C686&}A{\c&H00EBEBEB&} {\c&H00F0C686&}5{\c&H00EBEBEB&} {\c&H00F0C686&}VEZES{\c&H00EBEBEB&}\NNA SEMANA,
+Dialogue: 0,0:00:11.45,0:00:13.04,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}FAZER UMA\N{\c&H00F0C686&}DIETA{\c&H00EBEBEB&} DE 3 A 5
+Dialogue: 0,0:00:13.04,0:00:14.48,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}{\c&H00F0C686&}REFEIÇÕES{\c&H00EBEBEB&} POR DIA,
+Dialogue: 0,0:00:14.48,0:00:15.59,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TEM CONDIÇÃO\NDE CHEGAR
+Dialogue: 0,0:00:15.59,0:00:16.47,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}A {\c&H00F0C686&}QUALQUER{\c&H00EBEBEB&}\N{\c&H00F0C686&}RESULTADO.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:16.47,0:00:17.79,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}O QUE TU TEM\NQUE ACHAR
+Dialogue: 0,0:00:17.79,0:00:18.90,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}É UM {\c&H00F0C686&}PLANO{\c&H00EBEBEB&}
+Dialogue: 0,0:00:18.90,0:00:20.10,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}QUE {\c&H00F0C686&}COMBINE{\c&H00EBEBEB&}\NCONTIGO, UM PLANO
+Dialogue: 0,0:00:20.10,0:00:20.90,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}QUE TU TEM\N{\c&H00F0C686&}ADERÊNCIA{\c&H00EBEBEB&}
+Dialogue: 0,0:00:20.90,0:00:22.28,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}E TAMBÉM SE {\c&H00F0C686&}DEDICAR.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:22.28,0:00:23.66,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}NO CASO, EU\NFAÇO {\c&H00F0C686&}MARMITA{\c&H00EBEBEB&}
+Dialogue: 0,0:00:23.66,0:00:24.80,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}QUANDO ESTOU\NMUITO NA {\c&H00F0C686&}CORRERIA.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:24.80,0:00:25.49,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}COMO {\c&H00F0C686&}MARMITA,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:25.49,0:00:26.84,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}COMO MAIS\NREFEIÇÕES {\c&H00F0C686&}LÍQUIDAS{\c&H00EBEBEB&}
+Dialogue: 0,0:00:26.84,0:00:28.50,Cap,,0,0,0,,{\an5\pos(540,1498)\fs87}PRA SEREM MAIS\N{\c&H00F0C686&}RÁPIDAS,{\c&H00EBEBEB&} MAIS {\c&H00F0C686&}PRÁTICAS.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:28.50,0:00:29.70,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}ENTÃO, TUDO\N{\c&H00F0C686&}ADAPTADO,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:29.70,0:00:30.87,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}{\c&H00F0C686&}PLANEJADO{\c&H00EBEBEB&} PRA TI.
+Dialogue: 0,0:00:30.87,0:00:31.67,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TU TEM {\c&H00F0C686&}CONDIÇÃO{\c&H00EBEBEB&}
+Dialogue: 0,0:00:31.67,0:00:32.41,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}DE {\c&H00F0C686&}GANHAR,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:32.41,0:00:33.62,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}DE TER {\c&H00F0C686&}RESULTADOS.{\c&H00EBEBEB&}
+Dialogue: 1,0:00:33.62,0:00:36.07,Cta,,0,0,0,,{\an5\move(540,1600,540,1498,0,500)\fad(500,0)}{\c&H00F0C686&}ME SIGA{\c&H00EBEBEB&} PARA MAIS
