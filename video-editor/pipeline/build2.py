@@ -129,7 +129,7 @@ for k, (img, s0, s1) in enumerate(CARDS):
               f'fade=t=out:st={t1 - 0.25:.3f}:d=0.25:alpha=1[k{k}];'
               f"[c{k}][k{k}]overlay=x=(W-w)/2:y='{CARD_Y}+40*max(0\\,1-(t-{t0:.3f})/0.25)':"
               f"enable='between(t,{t0:.3f},{t1:.3f})':format=auto[c{k + 1}];")
-vf = (chain + f'[c{len(CARDS)}][1:v]overlay=x=(W-w)/2:y=170-h/2:format=auto,fade=t=in:st=0:d=0.3,'
+vf = (chain + f'[c{len(CARDS)}][1:v]overlay=x=(W-w)/2:y={C.get('logo_y', 170)}-h/2:format=auto,fade=t=in:st=0:d=0.3,'
       f'fade=t=out:st={TOTAL_V - 0.3:.3f}:d=0.3,format=yuv420p[vout]')
 open(f'{P}/final_filter.txt', 'w').write(vf)
 subprocess.run(['ffmpeg', '-v', 'error', '-y', *inputs,

@@ -1,0 +1,224 @@
+{
+ "src_size": [
+  720,
+  1280
+ ],
+ "tight_y0": 20,
+ "logo_y": 72,
+ "first_zoom": "T",
+ "last_end": 58.9,
+ "speech_end": 58.6,
+ "tail": 2.3,
+ "sfx": [
+  [
+   "whoosh",
+   22.24,
+   -14
+  ],
+  [
+   "whoosh",
+   41.34,
+   -14
+  ]
+ ],
+ "cues": [
+  [
+   0.64,
+   "ETHUR, PRECISO COMER FRANGO E BATATA DOCE",
+   [
+    "FRANGO",
+    "BATATA",
+    "DOCE"
+   ]
+  ],
+  [
+   2.9,
+   "SE EU QUISER EMAGRECER?",
+   [
+    "EMAGRECER?"
+   ],
+   true
+  ],
+  [
+   4.57,
+   "CARA, SE TU GOSTA, SIM.",
+   [
+    "SIM."
+   ]
+  ],
+  [
+   6.91,
+   "A DIETA TEM QUE SER FEITA, DEVE SER FEITA",
+   []
+  ],
+  [
+   9.92,
+   "E TU SÓ VAI TER ADERÊNCIA NELA",
+   [
+    "ADERÊNCIA"
+   ]
+  ],
+  [
+   11.5,
+   "SE CONSUMIR ALIMENTOS QUE TU GOSTA",
+   [
+    "GOSTA"
+   ],
+   true
+  ],
+  [
+   13.6,
+   "EU, POR EXEMPLO, NÃO SOU MUITO DE BATATA DOCE",
+   []
+  ],
+  [
+   15.6,
+   "PREFIRO BATATA INGLESA, ARROZ,",
+   [
+    "INGLESA,",
+    "ARROZ,"
+   ],
+   true
+  ],
+  [
+   17.76,
+   "MANDIOCA E OUTRAS FONTES DE CARBOIDRATO",
+   [
+    "MANDIOCA"
+   ]
+  ],
+  [
+   19.5,
+   "ENTÃO EU INCLUO ESSAS OPÇÕES",
+   [],
+   true
+  ],
+  [
+   22.24,
+   "FRANGO: A MAIORIA DAS PESSOAS",
+   [
+    "FRANGO:"
+   ]
+  ],
+  [
+   23.6,
+   "NÃO GOSTA MUITO DO PEITO",
+   [
+    "PEITO"
+   ],
+   true
+  ],
+  [
+   24.64,
+   "É UM POUQUINHO MAIS SECO",
+   []
+  ],
+  [
+   26.6,
+   "EU GOSTO, COMO SEM PROBLEMA NENHUM",
+   [],
+   true
+  ],
+  [
+   28.0,
+   "MAS PODE SUBSTITUIR POR OUTRAS PROTEÍNAS",
+   [
+    "PROTEÍNAS"
+   ],
+   true
+  ],
+  [
+   30.01,
+   "PATINHO, MOELA, SOBRECOXA",
+   [
+    "PATINHO,",
+    "MOELA,",
+    "SOBRECOXA"
+   ]
+  ],
+  [
+   33.6,
+   "EU, POR EXEMPLO, AGORA",
+   []
+  ],
+  [
+   34.94,
+   "GOSTO MUITO DE CREPIOCA",
+   [
+    "CREPIOCA"
+   ]
+  ],
+  [
+   36.7,
+   "TÔ COMENDO UMA CREPIOCA COM DOCE DE LEITE",
+   [
+    "DOCE",
+    "LEITE"
+   ],
+   true
+  ],
+  [
+   39.1,
+   "ISSO FICA MUITO BOM, CERTO?",
+   []
+  ],
+  [
+   41.34,
+   "A DIETA TEM QUE SER FEITA COM BASE",
+   [],
+   true
+  ],
+  [
+   43.4,
+   "NO QUE TU PRECISA COMER, NOS TEUS MACRONUTRIENTES",
+   [
+    "MACRONUTRIENTES"
+   ]
+  ],
+  [
+   48.7,
+   "E COM BASE EM ALIMENTOS QUE TU GOSTA",
+   [
+    "GOSTA"
+   ]
+  ],
+  [
+   50.1,
+   "PORQUE O PRINCIPAL QUANDO TU TÁ DE DIETA",
+   []
+  ],
+  [
+   52.57,
+   "É A ADERÊNCIA",
+   [
+    "ADERÊNCIA"
+   ]
+  ],
+  [
+   53.69,
+   "SÓ ASSIM TU VAI TER RESULTADOS.",
+   [
+    "RESULTADOS."
+   ]
+  ],
+  [
+   54.9,
+   "SE TU QUISER UMA DIETA FEITA PRA TI",
+   [],
+   true
+  ],
+  [
+   56.73,
+   "COM OS ALIMENTOS QUE TU GOSTA,",
+   []
+  ],
+  [
+   57.9,
+   "VEM PRO TIME!",
+   [
+    "TIME!"
+   ],
+   true
+  ]
+ ]
+}

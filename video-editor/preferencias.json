@@ -25,7 +25,7 @@
     "fonte_legenda": "Montserrat Black, caixa alta, tamanho 96 (reduz automaticamente para caber na safe zone), contorno #242424 8px + sombra",
     "legenda_posicao": "centro em y=1498 (78%), sem animacao de entrada. build.py: CAPTION_ANIM = False",
     "enquadramento": "alterna aberto (1.0) e fechado (1.12) a cada corte; fechado ancorado no topo pra manter a caixinha de pergunta. build.py: ZOOMS = True",
-    "logo": "centralizado no topo, ~230px de largura, 60% opacidade, sombra #242424",
+    "logo": "centralizado no topo, ~230px de largura, 60% opacidade, sombra #242424; se a caixinha de pergunta comeca alta (topo < ~280px na saida), subir o logo pra y=72 (config logo_y) e ancorar o corte fechado mais alto",
     "grade_frio": "DESATIVADO por pedido do usuario. build.py: GRADE = False",
     "audio": "voz HPF 80Hz + comp 3:1 -18dB, -16 LUFS; trilha procedural -22 LUFS com ducking -8dB; SFX so em impacto (-13 a -16dB); limitador -1dBFS (alimiter) em vez de reduzir o mix todo; limiar de silencio relativo ao ruido do clipe",
     "transcricao": "Whisper turbo (sherpa-onnx, baixado do GitHub) em fatias curtas; HuggingFace bloqueado neste ambiente",
