@@ -1,56 +1,285 @@
 {
- "src_size": [720, 1280],
+ "src_size": [
+  720,
+  1280
+ ],
  "tight_y0": 40,
  "first_zoom": "T",
  "last_end": 122.66,
  "speech_end": 122.6,
  "tail": 2.3,
- "sfx": [["whoosh", 101.61, -14]],
+ "sfx": [
+  [
+   "whoosh",
+   101.61,
+   -14
+  ]
+ ],
  "card_y": 225,
  "card_scale": 0.92,
  "cards": [
-  ["cards/plano.png", 21.48, 26.63],
-  ["cards/pizza.png", 27.44, 31.11],
-  ["cards/energia.png", 33.64, 43.11],
-  ["cards/sono.png", 53.13, 62.50],
-  ["cards/peso.png", 69.71, 76.13],
-  ["cards/feedback.png", 101.61, 110.76]
+  [
+   "cards/plano.png",
+   21.48,
+   26.63
+  ],
+  [
+   "cards/pizza.png",
+   27.44,
+   31.11
+  ],
+  [
+   "cards/energia.png",
+   33.64,
+   43.11
+  ],
+  [
+   "cards/sono.png",
+   53.13,
+   62.5
+  ],
+  [
+   "cards/peso.png",
+   69.71,
+   76.13
+  ],
+  [
+   "cards/feedback.png",
+   101.61,
+   110.76
+  ]
  ],
  "cues": [
-  [3.24, "EU VOU MOSTRAR HOJE PRA VOCÊS", []],
-  [4.79, "O PRIMEIRO FEEDBACK SEMANAL DE UM ALUNO", ["FEEDBACK"]],
-  [7.21, "MEU AQUI NA CONSULTORIA", []],
-  [8.75, "ELE ERA UM CARA SEDENTÁRIO,", ["SEDENTÁRIO,"], true],
-  [10.57, "NÃO TREINAVA, NÃO COMIA DIREITO", []],
-  [12.75, "FAZ UMA SEMANA QUE ELE TÁ AQUI COM A GENTE", ["UMA", "SEMANA"]],
-  [15.04, "FAZENDO TREINO E DIETA", []],
-  [21.48, "DE 0 A 100%, QUANTO SEGUIU O PLANO?", []],
-  [23.4, "70%", ["70%"], true],
-  [24.14, "TEVE UM PROBLEMA NO APLICATIVO", [], true],
-  [25.32, "QUE A GENTE JÁ RESOLVEU", []],
-  [27.44, "ALGO SAIU DO COMBINADO?", []],
-  [28.78, "TERÇA COMEU PIZZA, ROLÊ COM OS AMIGOS", ["PIZZA,"]],
-  [33.64, "ENERGIA NO DIA A DIA, DE 0 A 10?", ["ENERGIA"]],
-  [36.26, "10, TEM MUITO MAIS DISPOSIÇÃO AGORA", ["10,", "DISPOSIÇÃO"]],
-  [38.7, "ELE TÁ TREINANDO MELHOR, TÁ TREINANDO", []],
-  [40.65, "NÃO TREINAVA ANTES, TÁ COMENDO MUITO MELHOR", ["MELHOR"]],
-  [53.13, "SEU SONO PIOROU, MELHOROU", ["SONO"]],
-  [54.9, "OU FICOU IGUAL À SEMANA PASSADA?", []],
-  [56.2, "MELHOROU!", ["MELHOROU!"], true],
-  [56.65, "SINTO MUITO MAIS SONO E DURMO MUITO MELHOR", ["MELHOR"]],
-  [59.98, "OU SEJA, ALÉM DE TUDO ISSO", []],
-  [61.3, "ELE TÁ SE RECUPERANDO MELHOR", ["RECUPERANDO"], true],
-  [69.71, "PESO ATUAL: 90 KG", ["90"]],
-  [71.0, "ELE COMEÇOU COM 92", ["92"], true],
-  [72.53, "ELE JÁ PERDEU 2 KG", ["2", "KG"]],
-  [74.15, "VAI CONTINUAR PERDENDO AINDA MAIS", []],
-  [101.61, "UM FEEDBACK AÍ QUE ELE DEIXOU", ["FEEDBACK"]],
-  [104.0, "TEM SIDO MUITO BOM", ["BOM"], true],
-  [105.19, "É UMA MUDANÇA DE ROTINA, CLARO,", []],
-  [106.6, "MAS JÁ ME SINTO MUITO MAIS DISPOSTO", ["DISPOSTO"], true],
-  [108.72, "E TENDO MUITO MAIS ENERGIA PRA VIDA EM GERAL", ["ENERGIA"]],
-  [117.58, "QUISER MUDAR TEU FÍSICO, QUISER MUDAR TUA VIDA", ["VIDA"]],
-  [120.46, "VEM PRO TIME!", ["TIME!"]],
-  [121.47, "LINK NA BIO", ["BIO"]]
- ]
+  [
+   3.24,
+   "EU VOU MOSTRAR HOJE PRA VOCÊS",
+   []
+  ],
+  [
+   4.79,
+   "O PRIMEIRO FEEDBACK SEMANAL DE UM ALUNO",
+   [
+    "FEEDBACK"
+   ]
+  ],
+  [
+   7.21,
+   "MEU AQUI NA CONSULTORIA",
+   []
+  ],
+  [
+   8.75,
+   "ELE ERA UM CARA SEDENTÁRIO,",
+   [
+    "SEDENTÁRIO,"
+   ],
+   true
+  ],
+  [
+   10.57,
+   "NÃO TREINAVA, NÃO COMIA DIREITO",
+   []
+  ],
+  [
+   12.75,
+   "FAZ UMA SEMANA QUE ELE TÁ AQUI COM A GENTE",
+   [
+    "UMA",
+    "SEMANA"
+   ]
+  ],
+  [
+   15.04,
+   "FAZENDO TREINO E DIETA",
+   []
+  ],
+  [
+   21.48,
+   "DE 0 A 100%, QUANTO SEGUIU O PLANO?",
+   []
+  ],
+  [
+   23.4,
+   "70%",
+   [
+    "70%"
+   ],
+   true
+  ],
+  [
+   24.14,
+   "TEVE UM PROBLEMA NO APLICATIVO",
+   [],
+   true
+  ],
+  [
+   25.32,
+   "QUE A GENTE JÁ RESOLVEU",
+   []
+  ],
+  [
+   27.44,
+   "ALGO SAIU DO COMBINADO?",
+   []
+  ],
+  [
+   28.78,
+   "TERÇA COMEU PIZZA, ROLÊ COM OS AMIGOS",
+   [
+    "PIZZA,"
+   ]
+  ],
+  [
+   33.64,
+   "ENERGIA NO DIA A DIA, DE 0 A 10?",
+   [
+    "ENERGIA"
+   ]
+  ],
+  [
+   36.26,
+   "10, TEM MUITO MAIS DISPOSIÇÃO AGORA",
+   [
+    "10,",
+    "DISPOSIÇÃO"
+   ]
+  ],
+  [
+   38.7,
+   "ELE TÁ TREINANDO MELHOR, TÁ TREINANDO",
+   []
+  ],
+  [
+   40.65,
+   "NÃO TREINAVA ANTES, TÁ COMENDO MUITO MELHOR",
+   [
+    "MELHOR"
+   ]
+  ],
+  [
+   53.13,
+   "SEU SONO PIOROU, MELHOROU",
+   [
+    "SONO"
+   ]
+  ],
+  [
+   54.9,
+   "OU FICOU IGUAL À SEMANA PASSADA?",
+   []
+  ],
+  [
+   56.2,
+   "MELHOROU!",
+   [
+    "MELHOROU!"
+   ],
+   true
+  ],
+  [
+   56.65,
+   "SINTO MUITO MAIS SONO E DURMO MUITO MELHOR",
+   [
+    "MELHOR"
+   ]
+  ],
+  [
+   59.98,
+   "OU SEJA, ALÉM DE TUDO ISSO",
+   []
+  ],
+  [
+   61.3,
+   "ELE TÁ SE RECUPERANDO MELHOR",
+   [
+    "RECUPERANDO"
+   ],
+   true
+  ],
+  [
+   69.71,
+   "PESO ATUAL: 90 KG",
+   [
+    "90"
+   ]
+  ],
+  [
+   71.0,
+   "ELE COMEÇOU COM 92",
+   [
+    "92"
+   ],
+   true
+  ],
+  [
+   72.53,
+   "ELE JÁ PERDEU 2 KG",
+   [
+    "2",
+    "KG"
+   ]
+  ],
+  [
+   74.15,
+   "VAI CONTINUAR PERDENDO AINDA MAIS",
+   []
+  ],
+  [
+   101.61,
+   "UM FEEDBACK AÍ QUE ELE DEIXOU",
+   [
+    "FEEDBACK"
+   ]
+  ],
+  [
+   104.0,
+   "TEM SIDO MUITO BOM",
+   [
+    "BOM"
+   ],
+   true
+  ],
+  [
+   105.19,
+   "É UMA MUDANÇA DE ROTINA, CLARO,",
+   []
+  ],
+  [
+   106.6,
+   "MAS JÁ ME SINTO MUITO MAIS DISPOSTO",
+   [
+    "DISPOSTO"
+   ],
+   true
+  ],
+  [
+   108.72,
+   "E TENDO MUITO MAIS ENERGIA PRA VIDA EM GERAL",
+   [
+    "ENERGIA"
+   ]
+  ],
+  [
+   117.58,
+   "QUISER MUDAR TEU FÍSICO, QUISER MUDAR TUA VIDA",
+   [
+    "VIDA"
+   ]
+  ],
+  [
+   120.46,
+   "VEM PRO TIME!",
+   [
+    "TIME!"
+   ]
+  ],
+  [
+   121.47,
+   "LINK NA BIO",
+   [
+    "BIO"
+   ]
+  ]
+ ],
+ "music": false
 }
