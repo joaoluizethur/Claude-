@@ -4,7 +4,10 @@ P,E=sys.argv[1],sys.argv[2]
 SEGS=json.load(open(f'{P}/segments.json'))
 a,sr=sf.read(f'{P}/a16.wav',dtype='float32'); hop=160
 db=20*np.log10(librosa.feature.rms(y=a,frame_length=480,hop_length=hop)[0]+1e-9)
-PAD, MINSIL, SIL_DB = 0.08, 0.18, -35
+PAD, MINSIL = 0.08, 0.18
+# silence threshold follows the clip's own noise floor (noisy phone audio sits near -35 dB)
+SIL_DB = max(-35.0, float(np.percentile(db, 10)) + 6)
+print('silence threshold', round(SIL_DB, 1))
 def silences(s0,s1):
     q=db[int(s0*100):int(s1*100)]<SIL_DB; out=[]; i=0
     while i<len(q):

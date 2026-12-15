@@ -161,10 +161,11 @@ f = int(0.3 * SR)
 mix[:f] *= np.linspace(0, 1, f)[:, None]
 mix[-f:] *= np.linspace(1, 0, f)[:, None]
 mix = pyln.normalize.loudness(mix, meter.integrated_loudness(mix), -16.0)
-peak = np.max(np.abs(mix))
-if peak > 0.89:
-    mix *= 0.89 / peak
-sf.write(f'{P}/mix.wav', mix, SR)
+# brick-wall limiter at -1 dBFS instead of scaling the whole mix down (keeps -16 LUFS on peaky phone audio)
+sf.write(f'{P}/mix_pre.wav', mix, SR)
+subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{P}/mix_pre.wav', '-af',
+                'alimiter=limit=0.89:attack=3:release=60:level=false', '-ar', str(SR), '-c:a', 'pcm_f32le', f'{P}/mix.wav'], check=True)
+mix, _ = sf.read(f'{P}/mix.wav', dtype='float32')
 subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{P}/video_noaudio.mp4', '-i', f'{P}/mix.wav',
                 '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '320k', '-ar', '48000', '-ac', '2',
                 '-shortest', '-movflags', '+faststart', f'{P}/final.mp4'], check=True)
