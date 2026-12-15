@@ -10,7 +10,7 @@
     "contorno": "#242424"
   },
   "cortar_silencios": "sim, agressivo (jump cuts)",
-  "trilha": "escolhe uma pra mim",
+  "trilha": "SEM MUSICA (padrao fixo desde 2026-12-15) - so a voz + whoosh nas viradas. build2.py: music=False por padrao; usar \"music\": true no config so se o usuario pedir",
   "sfx": "apenas whoosh em viradas de assunto - SEM pop/\"poc\" e SEM impactos graves",
   "color_grade": "NENHUM (cor original do video) - usuario pediu pra tirar o filtro frio",
   "referencia": "https://www.instagram.com/reel/DepyXBvibRI/",
@@ -33,7 +33,6 @@
     "pipeline": "pipeline/plan.py (trechos + frases) -> config.json (legendas revisadas) -> pipeline/build2.py (renderiza corte a corte, evita estouro de memoria em HEVC 1080p)",
     "videos_longos": "video longo e condensado para 30-60s mantendo o roteiro (gancho, mito, virada, dicas, fechamento, CTA falado); remover vinheta do CapCut no fim",
     "envio_videos_grandes": "usuario envia >30MB via GitHub Releases do repo joaoluizethur/Claude- (repo publico)",
-    "trilha_excecoes": "Oktoberfest (2026-10-20): polka bavara original (pipeline/gen_polka.py + FluidSynth) SO nesse video; padrao continua a trilha eletronica",
     "memes": "videos de humor curtos: nao cortar a pausa da piada, punch-in seco na revelacao, congelar em frame nitido com o CTA; nao esticar pra 30s",
     "videos_em_partes": "quando chegam 2+ arquivos do mesmo cenario (ex: 60s + continuacao), juntar na ordem e remover a frase repetida na emenda",
     "ambiente": "script de setup do ambiente \"Padrao\" instala os pacotes e baixa whisper turbo + silero_vad em /opt/video-editor; fontes/logo/sfx sao recriados do repo (pipeline/gen_sfx.py, assets/logo-et-team.png, @fontsource/montserrat via npm)",
