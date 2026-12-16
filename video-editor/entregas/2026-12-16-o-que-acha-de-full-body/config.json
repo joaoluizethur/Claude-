@@ -1,0 +1,317 @@
+{
+ "src_size": [
+  720,
+  1280
+ ],
+ "tight_y0": 20,
+ "logo_y": 150,
+ "first_zoom": "T",
+ "last_end": 57.2,
+ "speech_end": 57.05,
+ "tail": 2.3,
+ "sfx": [
+  [
+   "whoosh",
+   14.39,
+   -14
+  ],
+  [
+   "whoosh",
+   46.56,
+   -14
+  ]
+ ],
+ "cues": [
+  [
+   0.6,
+   "O QUE TU ACHA DE FULL BODY?",
+   [
+    "FULL",
+    "BODY?"
+   ]
+  ],
+  [
+   2.0,
+   "CARA, EU GOSTO MUITO.",
+   [
+    "GOSTO"
+   ],
+   true
+  ],
+  [
+   2.8,
+   "PARTICULARMENTE, EU SOU FÃ",
+   [
+    "FÃ"
+   ]
+  ],
+  [
+   4.52,
+   "DE DIVISÕES DE TREINO",
+   [
+    "DIVISÕES"
+   ]
+  ],
+  [
+   5.6,
+   "QUE AUMENTAM A FREQUÊNCIA.",
+   [
+    "FREQUÊNCIA."
+   ],
+   true
+  ],
+  [
+   8.25,
+   "O QUE ACONTECE?",
+   [
+    "ACONTECE?"
+   ]
+  ],
+  [
+   9.52,
+   "O FULL BODY É MUITO DADO",
+   [
+    "FULL",
+    "BODY"
+   ]
+  ],
+  [
+   10.95,
+   "PRA INICIANTES.",
+   [
+    "INICIANTES."
+   ],
+   true
+  ],
+  [
+   11.4,
+   "ELE É MUITO BOM PRA INICIANTES",
+   [
+    "BOM"
+   ],
+   true
+  ],
+  [
+   12.9,
+   "E PRA INDIVÍDUOS MAIS AVANÇADOS TAMBÉM.",
+   [
+    "AVANÇADOS"
+   ],
+   true
+  ],
+  [
+   14.39,
+   "PORÉM, O INDIVÍDUO AVANÇADO,",
+   [
+    "PORÉM,"
+   ]
+  ],
+  [
+   16.13,
+   "QUE SE APROXIMA DA FALHA,",
+   [
+    "FALHA,"
+   ]
+  ],
+  [
+   17.6,
+   "QUE SABE FALHAR,",
+   [
+    "FALHAR,"
+   ],
+   true
+  ],
+  [
+   18.99,
+   "ELE NECESSITA DE MAIS SÉRIES",
+   [
+    "SÉRIES"
+   ]
+  ],
+  [
+   20.3,
+   "DE RECONHECIMENTO,",
+   [
+    "RECONHECIMENTO,"
+   ],
+   true
+  ],
+  [
+   21.52,
+   "MAIS SÉRIES PREPARATÓRIAS,",
+   [
+    "PREPARATÓRIAS,"
+   ]
+  ],
+  [
+   22.5,
+   "MAIS SÉRIES DE AQUECIMENTO.",
+   [
+    "AQUECIMENTO."
+   ],
+   true
+  ],
+  [
+   23.78,
+   "CONSEQUENTEMENTE, O TREINO FULL BODY",
+   [
+    "FULL",
+    "BODY"
+   ]
+  ],
+  [
+   25.67,
+   "PODE SE TORNAR MUITO LONGO,",
+   [
+    "LONGO,"
+   ]
+  ],
+  [
+   26.9,
+   "EM TORNO DE UMA HORA E MEIA,",
+   [
+    "HORA",
+    "E",
+    "MEIA,"
+   ],
+   true
+  ],
+  [
+   27.79,
+   "DUAS HORAS, ATÉ DUAS HORAS E MEIA,",
+   [
+    "MEIA,"
+   ],
+   true
+  ],
+  [
+   29.7,
+   "DEPENDENDO DOS EXERCÍCIOS ESCOLHIDOS.",
+   [
+    "EXERCÍCIOS"
+   ],
+   true
+  ],
+  [
+   31.79,
+   "O QUE, PRA UM INDIVÍDUO MAIS AVANÇADO,",
+   [
+    "AVANÇADO,"
+   ]
+  ],
+  [
+   33.69,
+   "APESAR DE SER MUITO BOM,",
+   [
+    "BOM,"
+   ]
+  ],
+  [
+   36.37,
+   "ELE É POUCO ADERENTE,",
+   [
+    "ADERENTE,"
+   ]
+  ],
+  [
+   37.57,
+   "PORQUE ELE SE TORNA CHATO.",
+   [
+    "CHATO."
+   ]
+  ],
+  [
+   39.56,
+   "PODE SER APENAS 3X NA SEMANA,",
+   [
+    "3X"
+   ]
+  ],
+  [
+   41.26,
+   "MAS PÔ, 3X NA SEMANA,",
+   [
+    "3X"
+   ],
+   true
+  ],
+  [
+   43.43,
+   "DUAS HORAS NA ACADEMIA...",
+   [
+    "DUAS",
+    "HORAS"
+   ]
+  ],
+  [
+   44.9,
+   "EU ACHO CHATO,",
+   [
+    "CHATO,"
+   ],
+   true
+  ],
+  [
+   45.77,
+   "EU NÃO GOSTARIA DE FAZER.",
+   [],
+   true
+  ],
+  [
+   46.56,
+   "ENTÃO, POR ESSE MOTIVO,",
+   []
+  ],
+  [
+   48.22,
+   "EU NORMALMENTE NÃO USO",
+   [
+    "NÃO",
+    "USO"
+   ]
+  ],
+  [
+   49.5,
+   "PRA INDIVÍDUOS MAIS AVANÇADOS,",
+   [
+    "AVANÇADOS,"
+   ]
+  ],
+  [
+   51.0,
+   "APESAR DE ACHAR,",
+   [],
+   true
+  ],
+  [
+   52.04,
+   "NA TEORIA,",
+   [
+    "TEORIA,"
+   ]
+  ],
+  [
+   53.2,
+   "UMA DIVISÃO DE TREINO MUITO BOA.",
+   [
+    "BOA."
+   ]
+  ],
+  [
+   54.6,
+   "NA PRÁTICA, ELA SE TORNA",
+   [
+    "PRÁTICA,"
+   ],
+   true
+  ],
+  [
+   55.92,
+   "MENOS ADERENTE.",
+   [
+    "MENOS",
+    "ADERENTE."
+   ]
+  ]
+ ]
+}
