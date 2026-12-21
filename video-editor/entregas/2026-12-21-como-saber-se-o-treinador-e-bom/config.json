@@ -12,7 +12,7 @@
  "sfx": [
   [
    "whoosh",
-   21.25,
+   26.74,
    -14
   ],
   [
@@ -94,36 +94,6 @@
    [
     "ENSINA."
    ]
-  ],
-  [
-   21.25,
-   "PORQUE SÃO ESSES CARAS,",
-   []
-  ],
-  [
-   22.88,
-   "MESMO QUE ELE FALE ALGUMA BOBAGEM,",
-   [
-    "BOBAGEM,"
-   ]
-  ],
-  [
-   24.1,
-   "MESMO QUE ELE FALE: “NÃO COMA PÃO”,",
-   [
-    "PÃO”,"
-   ],
-   true
-  ],
-  [
-   25.2,
-   "VÊ SE ELE NÃO COME PÃO.",
-   [
-    "NÃO",
-    "COME",
-    "PÃO."
-   ],
-   true
   ],
   [
    26.74,
