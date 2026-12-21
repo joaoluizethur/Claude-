@@ -1,0 +1,217 @@
+{
+ "shots": [
+  [
+   1.1,
+   3.1333333333333333,
+   "T"
+  ],
+  [
+   3.3666666666666667,
+   6.966666666666667,
+   "T"
+  ],
+  [
+   7.366666666666666,
+   8.733333333333333,
+   "W"
+  ],
+  [
+   8.766666666666667,
+   9.533333333333333,
+   "W"
+  ],
+  [
+   9.566666666666666,
+   10.7,
+   "W"
+  ],
+  [
+   10.833333333333334,
+   11.533333333333333,
+   "T"
+  ],
+  [
+   12.066666666666666,
+   12.666666666666666,
+   "T"
+  ],
+  [
+   12.833333333333334,
+   15.333333333333334,
+   "T"
+  ],
+  [
+   15.666666666666666,
+   17.5,
+   "W"
+  ],
+  [
+   21.9,
+   26.4,
+   "W"
+  ],
+  [
+   26.8,
+   28.3,
+   "T"
+  ],
+  [
+   28.366666666666667,
+   29.833333333333332,
+   "T"
+  ],
+  [
+   29.866666666666667,
+   32.13333333333333,
+   "W"
+  ],
+  [
+   33.0,
+   36.3,
+   "W"
+  ],
+  [
+   36.53333333333333,
+   39.666666666666664,
+   "T"
+  ],
+  [
+   39.7,
+   41.03333333333333,
+   "W"
+  ],
+  [
+   41.2,
+   42.733333333333334,
+   "W"
+  ],
+  [
+   43.06666666666667,
+   44.86666666666667,
+   "T"
+  ]
+ ],
+ "total_v": 37.66666666666664,
+ "cues": [
+  [
+   0.0,
+   "ETHUR, PULEI UMA REFEIÇÃO"
+  ],
+  [
+   2.03,
+   "E COMPENSEI NA SEGUNDA,"
+  ],
+  [
+   3.36,
+   "COMI DUAS EM UMA."
+  ],
+  [
+   4.19,
+   "TEM ALGUM PROBLEMA?"
+  ],
+  [
+   5.25,
+   "NÃO."
+  ],
+  [
+   5.64,
+   "NÃO TEM NENHUM PROBLEMA"
+  ],
+  [
+   7.07,
+   "PROS TEUS RESULTADOS,"
+  ],
+  [
+   7.78,
+   "PORÉM, EU NÃO RECOMENDO QUE FAÇA ISSO."
+  ],
+  [
+   9.6,
+   "POR QUÊ?"
+  ],
+  [
+   10.2,
+   "CASO TU ESTEJA NUMA FASE"
+  ],
+  [
+   11.56,
+   "QUE TU ESTEJA COMENDO MAIS,"
+  ],
+  [
+   12.7,
+   "PODE DIFICULTAR A TUA ADERÊNCIA"
+  ],
+  [
+   14.53,
+   "POR CONTA DE FICAR"
+  ],
+  [
+   15.07,
+   "UMA SEGUNDA REFEIÇÃO"
+  ],
+  [
+   16.27,
+   "MUITO GRANDE, MUITO PESADA,"
+  ],
+  [
+   17.7,
+   "TALVEZ TU NEM CONSIGA COMER TUDO."
+  ],
+  [
+   19.03,
+   "E CASO VOCÊ ESTEJA NUMA FASE"
+  ],
+  [
+   20.54,
+   "QUE TU COME UM POUQUINHO MENOS,"
+  ],
+  [
+   21.69,
+   "EM FASE DE PERDA DE GORDURA,"
+  ],
+  [
+   22.97,
+   "PODE SER RUIM TAMBÉM."
+  ],
+  [
+   24.3,
+   "TU PODE FICAR COM FOME,"
+  ],
+  [
+   25.31,
+   "TU PODE ACABAR FUGINDO DA DIETA"
+  ],
+  [
+   26.95,
+   "NESSE PERÍODO AÍ"
+  ],
+  [
+   27.57,
+   "QUE TU DEIXOU DE COMER."
+  ],
+  [
+   28.86,
+   "ENTÃO, CASO ACONTEÇA,"
+  ],
+  [
+   29.41,
+   "COMO COMIGO,"
+  ],
+  [
+   30.7,
+   "POR EXEMPLO, ACONTECEU HOJE,"
+  ],
+  [
+   32.03,
+   "NÃO TEM PROBLEMA TU COMPENSAR,"
+  ],
+  [
+   33.57,
+   "PORÉM, NÃO É IDEAL"
+  ],
+  [
+   34.47,
+   "QUE ISSO VIRE UMA ROTINA."
+  ]
+ ]
+}

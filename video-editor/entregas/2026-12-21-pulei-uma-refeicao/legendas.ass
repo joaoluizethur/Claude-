@@ -1,0 +1,45 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ET,96,&H00EBEBEB&,&H00EBEBEB&,&H00242424&,&H90000000&,0,0,0,0,100,100,1,0,1,8,4,5,108,108,0,1
+Style: Cta,Montserrat ET,78,&H00EBEBEB&,&H00EBEBEB&,&H00242424&,&H26242424&,0,0,0,0,100,100,1,0,3,26,0,5,108,108,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.03,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}ETHUR, PULEI\NUMA {\c&H00F0C686&}REFEIÇÃO{\c&H00EBEBEB&}
+Dialogue: 0,0:00:02.03,0:00:03.36,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}E {\c&H00F0C686&}COMPENSEI{\c&H00EBEBEB&}\NNA SEGUNDA,
+Dialogue: 0,0:00:03.36,0:00:04.19,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}COMI {\c&H00F0C686&}DUAS{\c&H00EBEBEB&} {\c&H00F0C686&}EM{\c&H00EBEBEB&} {\c&H00F0C686&}UMA.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:04.19,0:00:05.25,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TEM ALGUM\N{\c&H00F0C686&}PROBLEMA?{\c&H00EBEBEB&}
+Dialogue: 0,0:00:05.25,0:00:05.64,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}{\c&H00F0C686&}NÃO.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:05.64,0:00:07.07,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}NÃO TEM {\c&H00F0C686&}NENHUM{\c&H00EBEBEB&}\NPROBLEMA
+Dialogue: 0,0:00:07.07,0:00:07.78,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}PROS TEUS\N{\c&H00F0C686&}RESULTADOS,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:07.78,0:00:09.60,Cap,,0,0,0,,{\an5\pos(540,1498)\fs78}PORÉM, EU {\c&H00F0C686&}NÃO{\c&H00EBEBEB&}\N{\c&H00F0C686&}RECOMENDO{\c&H00EBEBEB&} QUE FAÇA ISSO.
+Dialogue: 0,0:00:09.60,0:00:10.20,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}POR {\c&H00F0C686&}QUÊ?{\c&H00EBEBEB&}
+Dialogue: 0,0:00:10.20,0:00:11.56,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}CASO TU ESTEJA\NNUMA FASE
+Dialogue: 0,0:00:11.56,0:00:12.70,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}QUE TU ESTEJA\NCOMENDO {\c&H00F0C686&}MAIS,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:12.70,0:00:14.53,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}PODE DIFICULTAR\NA TUA {\c&H00F0C686&}ADERÊNCIA{\c&H00EBEBEB&}
+Dialogue: 0,0:00:14.53,0:00:15.07,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}POR CONTA DE FICAR
+Dialogue: 0,0:00:15.07,0:00:16.27,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}UMA {\c&H00F0C686&}SEGUNDA{\c&H00EBEBEB&}\NREFEIÇÃO
+Dialogue: 0,0:00:16.27,0:00:17.70,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}MUITO {\c&H00F0C686&}GRANDE,{\c&H00EBEBEB&}\NMUITO {\c&H00F0C686&}PESADA,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:17.70,0:00:19.03,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TALVEZ TU NEM\NCONSIGA COMER {\c&H00F0C686&}TUDO.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:19.03,0:00:20.54,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}E CASO VOCÊ\NESTEJA NUMA FASE
+Dialogue: 0,0:00:20.54,0:00:21.69,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}QUE TU COME UM\NPOUQUINHO {\c&H00F0C686&}MENOS,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:21.69,0:00:22.97,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}EM FASE {\c&H00F0C686&}DE{\c&H00EBEBEB&} {\c&H00F0C686&}PERDA{\c&H00EBEBEB&}\N{\c&H00F0C686&}DE{\c&H00EBEBEB&} {\c&H00F0C686&}GORDURA,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:22.97,0:00:24.30,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}PODE SER\N{\c&H00F0C686&}RUIM{\c&H00EBEBEB&} TAMBÉM.
+Dialogue: 0,0:00:24.30,0:00:25.31,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TU PODE FICAR\NCOM {\c&H00F0C686&}FOME,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:25.31,0:00:26.95,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TU PODE ACABAR\N{\c&H00F0C686&}FUGINDO{\c&H00EBEBEB&} DA DIETA
+Dialogue: 0,0:00:26.95,0:00:27.57,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}NESSE PERÍODO AÍ
+Dialogue: 0,0:00:27.57,0:00:28.86,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}QUE TU DEIXOU\NDE COMER.
+Dialogue: 0,0:00:28.86,0:00:29.41,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}ENTÃO, CASO\NACONTEÇA,
+Dialogue: 0,0:00:29.41,0:00:30.70,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}COMO COMIGO,
+Dialogue: 0,0:00:30.70,0:00:32.03,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}POR EXEMPLO,\NACONTECEU {\c&H00F0C686&}HOJE,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:32.03,0:00:33.57,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}NÃO TEM PROBLEMA\NTU {\c&H00F0C686&}COMPENSAR,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:33.57,0:00:34.47,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}PORÉM, {\c&H00F0C686&}NÃO{\c&H00EBEBEB&} {\c&H00F0C686&}É{\c&H00EBEBEB&} {\c&H00F0C686&}IDEAL{\c&H00EBEBEB&}
+Dialogue: 0,0:00:34.47,0:00:35.37,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}QUE ISSO VIRE\NUMA {\c&H00F0C686&}ROTINA.{\c&H00EBEBEB&}
+Dialogue: 1,0:00:35.37,0:00:37.67,Cta,,0,0,0,,{\an5\move(540,1600,540,1498,0,500)\fad(500,0)}{\c&H00F0C686&}ME SIGA{\c&H00EBEBEB&} PARA MAIS

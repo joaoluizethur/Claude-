@@ -1,0 +1,242 @@
+{
+ "src_size": [
+  720,
+  1280
+ ],
+ "tight_y0": 20,
+ "logo_y": 90,
+ "first_zoom": "T",
+ "last_end": 44.85,
+ "speech_end": 44.72,
+ "tail": 2.3,
+ "sfx": [
+  [
+   "whoosh",
+   12.05,
+   -14
+  ],
+  [
+   "whoosh",
+   37.83,
+   -14
+  ]
+ ],
+ "cues": [
+  [
+   1.1,
+   "ETHUR, PULEI UMA REFEIÇÃO",
+   [
+    "REFEIÇÃO"
+   ]
+  ],
+  [
+   3.36,
+   "E COMPENSEI NA SEGUNDA,",
+   [
+    "COMPENSEI"
+   ]
+  ],
+  [
+   4.5,
+   "COMI DUAS EM UMA.",
+   [
+    "DUAS",
+    "EM",
+    "UMA."
+   ],
+   true
+  ],
+  [
+   5.52,
+   "TEM ALGUM PROBLEMA?",
+   [
+    "PROBLEMA?"
+   ]
+  ],
+  [
+   6.59,
+   "NÃO.",
+   [
+    "NÃO."
+   ],
+   true
+  ],
+  [
+   7.37,
+   "NÃO TEM NENHUM PROBLEMA",
+   [
+    "NENHUM"
+   ]
+  ],
+  [
+   8.76,
+   "PROS TEUS RESULTADOS,",
+   [
+    "RESULTADOS,"
+   ],
+   true
+  ],
+  [
+   9.58,
+   "PORÉM, EU NÃO RECOMENDO QUE FAÇA ISSO.",
+   [
+    "NÃO",
+    "RECOMENDO"
+   ]
+  ],
+  [
+   12.05,
+   "POR QUÊ?",
+   [
+    "QUÊ?"
+   ]
+  ],
+  [
+   12.83,
+   "CASO TU ESTEJA NUMA FASE",
+   []
+  ],
+  [
+   14.0,
+   "QUE TU ESTEJA COMENDO MAIS,",
+   [
+    "MAIS,"
+   ],
+   true
+  ],
+  [
+   15.67,
+   "PODE DIFICULTAR A TUA ADERÊNCIA",
+   [
+    "ADERÊNCIA"
+   ]
+  ],
+  [
+   21.9,
+   "POR CONTA DE FICAR",
+   []
+  ],
+  [
+   22.6,
+   "UMA SEGUNDA REFEIÇÃO",
+   [
+    "SEGUNDA"
+   ],
+   true
+  ],
+  [
+   23.64,
+   "MUITO GRANDE, MUITO PESADA,",
+   [
+    "GRANDE,",
+    "PESADA,"
+   ]
+  ],
+  [
+   25.0,
+   "TALVEZ TU NEM CONSIGA COMER TUDO.",
+   [
+    "TUDO."
+   ],
+   true
+  ],
+  [
+   26.79,
+   "E CASO VOCÊ ESTEJA NUMA FASE",
+   []
+  ],
+  [
+   28.37,
+   "QUE TU COME UM POUQUINHO MENOS,",
+   [
+    "MENOS,"
+   ]
+  ],
+  [
+   29.4,
+   "EM FASE DE PERDA DE GORDURA,",
+   [
+    "PERDA",
+    "DE",
+    "GORDURA,"
+   ],
+   true
+  ],
+  [
+   30.9,
+   "PODE SER RUIM TAMBÉM.",
+   [
+    "RUIM"
+   ],
+   true
+  ],
+  [
+   33.03,
+   "TU PODE FICAR COM FOME,",
+   [
+    "FOME,"
+   ]
+  ],
+  [
+   34.2,
+   "TU PODE ACABAR FUGINDO DA DIETA",
+   [
+    "FUGINDO"
+   ],
+   true
+  ],
+  [
+   35.5,
+   "NESSE PERÍODO AÍ",
+   [],
+   true
+  ],
+  [
+   36.53,
+   "QUE TU DEIXOU DE COMER.",
+   []
+  ],
+  [
+   37.83,
+   "ENTÃO, CASO ACONTEÇA,",
+   []
+  ],
+  [
+   38.58,
+   "COMO COMIGO,",
+   [],
+   true
+  ],
+  [
+   39.7,
+   "POR EXEMPLO, ACONTECEU HOJE,",
+   [
+    "HOJE,"
+   ]
+  ],
+  [
+   41.2,
+   "NÃO TEM PROBLEMA TU COMPENSAR,",
+   [
+    "COMPENSAR,"
+   ]
+  ],
+  [
+   43.06,
+   "PORÉM, NÃO É IDEAL",
+   [
+    "NÃO",
+    "É",
+    "IDEAL"
+   ]
+  ],
+  [
+   43.97,
+   "QUE ISSO VIRE UMA ROTINA.",
+   [
+    "ROTINA."
+   ],
+   true
+  ]
+ ]
+}
