@@ -1,42 +1,43 @@
 {
-  "plataforma": "Reels/TikTok/Shorts 9:16 (1080x1920)",
-  "duracao_alvo": "30-60s",
-  "ritmo": "dinamico - corte a cada 3-5s",
-  "estilo_visual": "cru/autentico (PADRAO FIXO) - COM alternancia de zoom (aberto 1.0 / fechado 1.12) a cada corte; legenda entra e sai seca sem animacao; sem transicoes",
-  "legendas": "frase por frase, centralizada",
-  "cores_legenda": {
-    "principal": "#EBEBEB",
-    "destaque": "#86C6F0",
-    "contorno": "#242424"
-  },
-  "cortar_silencios": "sim, agressivo (jump cuts)",
-  "trilha": "SEM MUSICA (padrao fixo desde 2026-12-15) - so a voz + whoosh nas viradas. build2.py: music=False por padrao; usar \"music\": true no config so se o usuario pedir",
-  "sfx": "apenas whoosh em viradas de assunto - SEM pop/\"poc\" e SEM impactos graves",
-  "color_grade": "NENHUM (cor original do video) - usuario pediu pra tirar o filtro frio",
-  "referencia": "https://www.instagram.com/reel/DepyXBvibRI/",
-  "paleta_marca": [
-    "#EBEBEB",
-    "#242424",
-    "#86C6F0"
-  ],
-  "logo": "video-editor/assets/logo-et-team.png",
-  "fonte": "Montserrat Black",
-  "aprendizados": {
-    "fonte_legenda": "Montserrat Black, caixa alta, tamanho 96 (reduz automaticamente para caber na safe zone), contorno #242424 8px + sombra",
-    "legenda_posicao": "centro em y=1498 (78%), sem animacao de entrada. build.py: CAPTION_ANIM = False",
-    "enquadramento": "alterna aberto (1.0) e fechado (1.12) a cada corte; fechado ancorado no topo pra manter a caixinha de pergunta. build.py: ZOOMS = True",
-    "logo": "centralizado no topo, ~230px de largura, 60% opacidade, sombra #242424; se a caixinha de pergunta comeca alta (topo < ~280px na saida), subir o logo pra y=72 (config logo_y) e ancorar o corte fechado mais alto",
-    "grade_frio": "DESATIVADO por pedido do usuario. build.py: GRADE = False",
-    "audio": "voz HPF 80Hz + comp 3:1 -18dB, -16 LUFS; trilha procedural -22 LUFS com ducking -8dB; SFX so em impacto (-13 a -16dB); limitador -1dBFS (alimiter) em vez de reduzir o mix todo; limiar de silencio relativo ao ruido do clipe",
-    "transcricao": "Whisper turbo (sherpa-onnx, baixado do GitHub) em fatias curtas; HuggingFace bloqueado neste ambiente",
-    "export": "H.264 CRF18 slow yuv420p 30fps, AAC 320k 48k, faststart",
-    "pipeline": "pipeline/plan.py (trechos + frases) -> config.json (legendas revisadas) -> pipeline/build2.py (renderiza corte a corte, evita estouro de memoria em HEVC 1080p)",
-    "videos_longos": "video longo e condensado para 30-60s mantendo o roteiro (gancho, mito, virada, dicas, fechamento, CTA falado); remover vinheta do CapCut no fim",
-    "envio_videos_grandes": "usuario envia >30MB via GitHub Releases do repo joaoluizethur/Claude- (repo publico)",
-    "memes": "videos de humor curtos: nao cortar a pausa da piada, punch-in seco na revelacao, congelar em frame nitido com o CTA; nao esticar pra 30s",
-    "videos_em_partes": "quando chegam 2+ arquivos do mesmo cenario (ex: 60s + continuacao), juntar na ordem e remover a frase repetida na emenda",
-    "ambiente": "script de setup do ambiente \"Padrao\" instala os pacotes e baixa whisper turbo + silero_vad em /opt/video-editor; fontes/logo/sfx sao recriados do repo (pipeline/gen_sfx.py, assets/logo-et-team.png, @fontsource/montserrat via npm)",
-    "cards_prints": "prints de feedback/check-in de aluno viram cards (cantos arredondados + sombra) que sobem com fade sob o logo (y=225, 92%) enquanto ele le a resposta; legenda repete o conteudo. build2.py: config \"cards\""
-  },
-  "cta_final": "\"ME SIGA PARA MAIS\" (\"ME SIGA\" em #86C6F0), caixa #242424, slide de baixo + fade 0.5s logo apos a ultima fala; ultimo frame congelado ~2.3s. build.py: CTA / TAIL"
+ "plataforma": "Reels/TikTok/Shorts 9:16 (1080x1920)",
+ "duracao_alvo": "30-60s",
+ "ritmo": "dinamico - corte a cada 3-5s",
+ "estilo_visual": "cru/autentico (PADRAO FIXO) - COM alternancia de zoom (aberto 1.0 / fechado 1.12) a cada corte; legenda entra e sai seca sem animacao; sem transicoes",
+ "legendas": "frase por frase, centralizada",
+ "cores_legenda": {
+  "principal": "#EBEBEB",
+  "destaque": "#86C6F0",
+  "contorno": "#242424"
+ },
+ "cortar_silencios": "sim, agressivo (jump cuts)",
+ "trilha": "SEM MUSICA (padrao fixo desde 2026-12-15) - so a voz + whoosh nas viradas. build2.py: music=False por padrao; usar \"music\": true no config so se o usuario pedir",
+ "sfx": "apenas whoosh em viradas de assunto - SEM pop/\"poc\" e SEM impactos graves",
+ "color_grade": "NENHUM (cor original do video) - usuario pediu pra tirar o filtro frio",
+ "referencia": "https://www.instagram.com/reel/DepyXBvibRI/",
+ "paleta_marca": [
+  "#EBEBEB",
+  "#242424",
+  "#86C6F0"
+ ],
+ "logo": "video-editor/assets/logo-et-team.png",
+ "fonte": "Montserrat Black",
+ "aprendizados": {
+  "fonte_legenda": "Montserrat Black, caixa alta, tamanho 96 (reduz automaticamente para caber na safe zone), contorno #242424 8px + sombra",
+  "legenda_posicao": "centro em y=1498 (78%), sem animacao de entrada. build.py: CAPTION_ANIM = False",
+  "enquadramento": "alterna aberto (1.0) e fechado (1.12) a cada corte; fechado ancorado no topo pra manter a caixinha de pergunta. build.py: ZOOMS = True",
+  "logo": "centralizado no topo, ~230px de largura, 60% opacidade, sombra #242424; se a caixinha de pergunta comeca alta (topo < ~280px na saida), subir o logo pra y=72 (config logo_y) e ancorar o corte fechado mais alto",
+  "grade_frio": "DESATIVADO por pedido do usuario. build.py: GRADE = False",
+  "audio": "voz HPF 80Hz + comp 3:1 -18dB, -16 LUFS; trilha procedural -22 LUFS com ducking -8dB; SFX so em impacto (-13 a -16dB); limitador -1dBFS (alimiter) em vez de reduzir o mix todo; limiar de silencio relativo ao ruido do clipe",
+  "transcricao": "Whisper turbo (sherpa-onnx, baixado do GitHub) em fatias curtas; HuggingFace bloqueado neste ambiente",
+  "export": "H.264 CRF18 slow yuv420p 30fps, AAC 320k 48k, faststart",
+  "pipeline": "pipeline/plan.py (trechos + frases) -> config.json (legendas revisadas) -> pipeline/build2.py (renderiza corte a corte, evita estouro de memoria em HEVC 1080p)",
+  "videos_longos": "video longo e condensado para 30-60s mantendo o roteiro (gancho, mito, virada, dicas, fechamento, CTA falado); remover vinheta do CapCut no fim",
+  "envio_videos_grandes": "usuario envia >30MB via GitHub Releases do repo joaoluizethur/Claude- (repo publico)",
+  "memes": "videos de humor curtos: nao cortar a pausa da piada, punch-in seco na revelacao, congelar em frame nitido com o CTA; nao esticar pra 30s",
+  "videos_em_partes": "quando chegam 2+ arquivos do mesmo cenario (ex: 60s + continuacao), juntar na ordem e remover a frase repetida na emenda",
+  "ambiente": "script de setup do ambiente \"Padrao\" instala os pacotes e baixa whisper turbo + silero_vad em /opt/video-editor; fontes/logo/sfx sao recriados do repo (pipeline/gen_sfx.py, assets/logo-et-team.png, @fontsource/montserrat via npm)",
+  "cards_prints": "prints de feedback/check-in de aluno viram cards (cantos arredondados + sombra) que sobem com fade sob o logo (y=225, 92%) enquanto ele le a resposta; legenda repete o conteudo. build2.py: config \"cards\"",
+  "cards_antes_depois": "fotos antes/depois de alunos viram cards (pipeline/make_ba_cards.py: 920px, cantos arredondados, sombra, pills ANTES #242424 / DEPOIS azul, divisoria branca) em sequencia rapida (~1s cada, tempo dividido igual) no trecho 'igual essas pessoas aqui'; caminhos dos cards em config devem ser absolutos"
+ },
+ "cta_final": "\"ME SIGA PARA MAIS\" (\"ME SIGA\" em #86C6F0), caixa #242424, slide de baixo + fade 0.5s logo apos a ultima fala; ultimo frame congelado ~2.3s. build.py: CTA / TAIL"
 }

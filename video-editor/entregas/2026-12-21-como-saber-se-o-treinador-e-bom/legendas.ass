@@ -1,0 +1,37 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 2
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Montserrat ET,96,&H00EBEBEB&,&H00EBEBEB&,&H00242424&,&H90000000&,0,0,0,0,100,100,1,0,1,8,4,5,108,108,0,1
+Style: Cta,Montserrat ET,78,&H00EBEBEB&,&H00EBEBEB&,&H00242424&,&H26242424&,0,0,0,0,100,100,1,0,3,26,0,5,108,108,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.59,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TU TÁ PROCURANDO\NUM {\c&H00F0C686&}TREINADOR,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:01.59,0:00:03.23,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}UM {\c&H00F0C686&}PERSONAL,{\c&H00EBEBEB&}\NUMA {\c&H00F0C686&}CONSULTORIA,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:03.23,0:00:04.28,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TU QUER SABER\NSE ESSE CARA
+Dialogue: 0,0:00:04.28,0:00:04.77,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}REALMENTE É {\c&H00F0C686&}BOM?{\c&H00EBEBEB&}
+Dialogue: 0,0:00:04.77,0:00:06.55,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}VEJA SE ELE {\c&H00F0C686&}TREINA{\c&H00EBEBEB&}
+Dialogue: 0,0:00:06.55,0:00:08.03,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}DA FORMA QUE ELE\N{\c&H00F0C686&}PREGA{\c&H00EBEBEB&} PROS ALUNOS.
+Dialogue: 0,0:00:08.03,0:00:09.07,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}VEJA SE ELE {\c&H00F0C686&}COME{\c&H00EBEBEB&}
+Dialogue: 0,0:00:09.07,0:00:10.77,Cap,,0,0,0,,{\an5\pos(540,1498)\fs92}DA FORMA QUE ELE\NFALA QUE É PRA {\c&H00F0C686&}COMER.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:10.77,0:00:13.03,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}VEJA SE O {\c&H00F0C686&}LIFESTYLE{\c&H00EBEBEB&}\NDELE É CONDIZENTE
+Dialogue: 0,0:00:13.03,0:00:14.21,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}COM AQUILO\NQUE ELE {\c&H00F0C686&}ENSINA.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:14.21,0:00:15.37,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}PORQUE SÃO\NESSES CARAS
+Dialogue: 0,0:00:15.37,0:00:16.73,Cap,,0,0,0,,{\an5\pos(540,1498)\fs90}QUE TÊM\NCONHECIMENTO {\c&H00F0C686&}TEÓRICO{\c&H00EBEBEB&}
+Dialogue: 0,0:00:16.73,0:00:17.51,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}E {\c&H00F0C686&}PRÁTICO{\c&H00EBEBEB&}
+Dialogue: 0,0:00:17.51,0:00:18.88,Cap,,0,0,0,,{\an5\pos(540,1498)\fs89}PRA VOCÊ TER O\N{\c&H00F0C686&}RESULTADO{\c&H00EBEBEB&} NECESSÁRIO.
+Dialogue: 0,0:00:18.88,0:00:20.83,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}E EU NÃO TÔ\NFALANDO {\c&H00F0C686&}SÓ{\c&H00EBEBEB&} {\c&H00F0C686&}DE{\c&H00EBEBEB&} {\c&H00F0C686&}MIM,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:20.83,0:00:21.77,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}TÔ FALANDO DE\N{\c&H00F0C686&}QUALQUER{\c&H00EBEBEB&} {\c&H00F0C686&}UM,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:21.77,0:00:22.87,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}EM PRATICAMENTE\NQUALQUER {\c&H00F0C686&}ÁREA.{\c&H00EBEBEB&}
+Dialogue: 0,0:00:22.87,0:00:23.37,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}BELEZA?
+Dialogue: 0,0:00:23.37,0:00:24.62,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}ENTÃO, SE TU QUER\NTER {\c&H00F0C686&}RESULTADO{\c&H00EBEBEB&}
+Dialogue: 0,0:00:24.62,0:00:25.85,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}SEM {\c&H00F0C686&}RADICALISMO,{\c&H00EBEBEB&}
+Dialogue: 0,0:00:25.85,0:00:26.97,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}IGUAL ESSAS\N{\c&H00F0C686&}PESSOAS{\c&H00EBEBEB&} AQUI,
+Dialogue: 0,0:00:26.97,0:00:27.73,Cap,,0,0,0,,{\an5\pos(540,1498)\fs96}VEM PRO {\c&H00F0C686&}TIME!{\c&H00EBEBEB&}
+Dialogue: 1,0:00:27.73,0:00:29.93,Cta,,0,0,0,,{\an5\move(540,1600,540,1498,0,500)\fad(500,0)}{\c&H00F0C686&}ME SIGA{\c&H00EBEBEB&} PARA MAIS

@@ -1,0 +1,208 @@
+{
+ "src_size": [
+  720,
+  1280
+ ],
+ "tight_y0": 20,
+ "logo_y": 170,
+ "first_zoom": "T",
+ "last_end": 44.5,
+ "speech_end": 44.45,
+ "tail": 2.3,
+ "sfx": [
+  [
+   "whoosh",
+   26.74,
+   -14
+  ],
+  [
+   "whoosh",
+   39.07,
+   -14
+  ]
+ ],
+ "cues": [
+  [
+   0.9,
+   "TU TÁ PROCURANDO UM TREINADOR,",
+   [
+    "TREINADOR,"
+   ]
+  ],
+  [
+   2.3,
+   "UM PERSONAL, UMA CONSULTORIA,",
+   [
+    "PERSONAL,",
+    "CONSULTORIA,"
+   ],
+   true
+  ],
+  [
+   4.2,
+   "TU QUER SABER SE ESSE CARA",
+   [],
+   true
+  ],
+  [
+   5.0,
+   "REALMENTE É BOM?",
+   [
+    "BOM?"
+   ],
+   true
+  ],
+  [
+   7.05,
+   "VEJA SE ELE TREINA",
+   [
+    "TREINA"
+   ]
+  ],
+  [
+   9.0,
+   "DA FORMA QUE ELE PREGA PROS ALUNOS.",
+   [
+    "PREGA"
+   ],
+   true
+  ],
+  [
+   11.56,
+   "VEJA SE ELE COME",
+   [
+    "COME"
+   ]
+  ],
+  [
+   13.1,
+   "DA FORMA QUE ELE FALA QUE É PRA COMER.",
+   [
+    "COMER."
+   ]
+  ],
+  [
+   15.65,
+   "VEJA SE O LIFESTYLE DELE É CONDIZENTE",
+   [
+    "LIFESTYLE"
+   ]
+  ],
+  [
+   18.49,
+   "COM AQUILO QUE ELE ENSINA.",
+   [
+    "ENSINA."
+   ]
+  ],
+  [
+   26.74,
+   "PORQUE SÃO ESSES CARAS",
+   []
+  ],
+  [
+   27.8,
+   "QUE TÊM CONHECIMENTO TEÓRICO",
+   [
+    "TEÓRICO"
+   ],
+   true
+  ],
+  [
+   29.79,
+   "E PRÁTICO",
+   [
+    "PRÁTICO"
+   ]
+  ],
+  [
+   31.18,
+   "PRA VOCÊ TER O RESULTADO NECESSÁRIO.",
+   [
+    "RESULTADO"
+   ]
+  ],
+  [
+   32.98,
+   "E EU NÃO TÔ FALANDO SÓ DE MIM,",
+   [
+    "SÓ",
+    "DE",
+    "MIM,"
+   ]
+  ],
+  [
+   35.2,
+   "TÔ FALANDO DE QUALQUER UM,",
+   [
+    "QUALQUER",
+    "UM,"
+   ]
+  ],
+  [
+   36.56,
+   "EM PRATICAMENTE QUALQUER ÁREA.",
+   [
+    "ÁREA."
+   ]
+  ],
+  [
+   38.25,
+   "BELEZA?",
+   []
+  ],
+  [
+   39.07,
+   "ENTÃO, SE TU QUER TER RESULTADO",
+   [
+    "RESULTADO"
+   ]
+  ],
+  [
+   40.32,
+   "SEM RADICALISMO,",
+   [
+    "RADICALISMO,"
+   ]
+  ],
+  [
+   41.5,
+   "IGUAL ESSAS PESSOAS AQUI,",
+   [
+    "PESSOAS"
+   ],
+   true
+  ],
+  [
+   43.82,
+   "VEM PRO TIME!",
+   [
+    "TIME!"
+   ]
+  ]
+ ],
+ "cards": [
+  [
+   "/tmp/claude-0/s/564177262307/scratchpad/p11/cards/ba1.png",
+   39.07,
+   40.13
+  ],
+  [
+   "/tmp/claude-0/s/564177262307/scratchpad/p11/cards/ba2.png",
+   40.13,
+   41.2
+  ],
+  [
+   "/tmp/claude-0/s/564177262307/scratchpad/p11/cards/ba3.png",
+   41.2,
+   42.26
+  ],
+  [
+   "/tmp/claude-0/s/564177262307/scratchpad/p11/cards/ba4.png",
+   42.26,
+   44.5
+  ]
+ ],
+ "card_y": 225,
+ "card_scale": 0.92
+}
