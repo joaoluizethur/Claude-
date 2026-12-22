@@ -123,11 +123,12 @@ CARD_Y, CARD_SCALE = C.get('card_y', 225), C.get('card_scale', 0.92)
 chain = f'[0:v]fps={FPS},tpad=stop_mode=clone:stop={round(TAIL * FPS)},ass={P}/legendas.ass:fontsdir={E}/subfonts[c0];'
 inputs = ['-f', 'concat', '-safe', '0', '-i', f'{P}/shots.txt', '-i', f'{S}/proj/logo_ready.png']
 for k, (img, s0, s1) in enumerate(CARDS):
-    t0, t1 = to_out(s0), to_out(s1)
+    t0 = to_out(s0)
+    t1 = TOTAL_V if s1 == 'end' else to_out(s1)  # 'end': hold the card through the CTA tail
     inputs += ['-loop', '1', '-t', f'{TOTAL_V:.3f}', '-i', img]
     chain += (f'[{k + 2}:v]format=rgba,scale=iw*{CARD_SCALE}:-1,fade=t=in:st={t0:.3f}:d=0.25:alpha=1,'
-              f'fade=t=out:st={t1 - 0.25:.3f}:d=0.25:alpha=1[k{k}];'
-              f"[c{k}][k{k}]overlay=x=(W-w)/2:y='{CARD_Y}+40*max(0\\,1-(t-{t0:.3f})/0.25)':"
+              + (f'fade=t=out:st={t1 - 0.25:.3f}:d=0.25:alpha=1' if s1 != 'end' else 'null') + f'[k{k}];'
+              + f"[c{k}][k{k}]overlay=x=(W-w)/2:y='{CARD_Y}+40*max(0\\,1-(t-{t0:.3f})/0.25)':"
               f"enable='between(t,{t0:.3f},{t1:.3f})':format=auto[c{k + 1}];")
 vf = (chain + f'[c{len(CARDS)}][1:v]overlay=x=(W-w)/2:y={C.get('logo_y', 170)}-h/2:format=auto,fade=t=in:st=0:d=0.3,'
       f'fade=t=out:st={TOTAL_V - 0.3:.3f}:d=0.3,format=yuv420p[vout]')
